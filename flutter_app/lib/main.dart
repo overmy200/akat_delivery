@@ -1,5 +1,7 @@
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_app/core/theme/app_theme.dart';
+import 'package:flutter_app/design_system/design_system_screen.dart';
 import 'package:flutter_app/splash.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -25,12 +27,12 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter App',
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-        useMaterial3: true,
-      ),
+      title: 'Delivery App',
+      theme: AppTheme.lightTheme,
       home: const Splash(),
+      routes: {
+        '/design-system': (context) => const DesignSystemScreen(),
+      },
     );
   }
 }

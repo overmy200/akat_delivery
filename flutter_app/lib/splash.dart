@@ -7,7 +7,17 @@ class Splash extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       body: Center(
-        child: Text('Splash'),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            const Text('Splash'),
+            const SizedBox(height: 24),
+            TextButton(
+              onPressed: () => Navigator.pushNamed(context, '/design-system'),
+              child: const Text('ดู Design System'),
+            ),
+          ],
+        ),
       ),
     );
   }

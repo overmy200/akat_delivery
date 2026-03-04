@@ -49,6 +49,9 @@ dependencies:
   geolocator: ^13.0.2
   google_maps_flutter: ^2.14.2
 
+  # Design System
+  google_fonts: ^6.2.1
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
